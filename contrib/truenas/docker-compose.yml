@@ -1,4 +1,4 @@
-name: electrs-digibyte
+name: digibyte-electrs
 
 services:
   electrs:
@@ -23,7 +23,7 @@ services:
       - "50011:50001"
     volumes:
       - type: bind
-        source: /mnt/RAIDZ1APPS/electrs-digibyte
+        source: /mnt/RAIDZ1APPS/digibyte-electrs
         target: /data
 
 configs:

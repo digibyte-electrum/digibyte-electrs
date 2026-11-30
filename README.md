@@ -148,7 +148,7 @@ Create a second TrueNAS Custom App using this Compose-compatible YAML. It joins
 the existing `dgb-electrum-net` network created by the node app:
 
 ```yaml
-name: electrs-digibyte
+name: digibyte-electrs
 
 services:
   electrs:
@@ -173,7 +173,7 @@ services:
       - "50011:50001"
     volumes:
       - type: bind
-        source: /mnt/<pool>/apps/electrs-digibyte
+        source: /mnt/<pool>/apps/digibyte-electrs
         target: /data
 
 configs:
@@ -267,7 +267,7 @@ TrueNAS section, with these Linux-specific volume values:
 
 ```yaml
 volumes:
-  - /srv/electrs-digibyte/data:/data
+  - /srv/digibyte-electrs/data:/data
 ```
 
 Its network declaration must remain external because the node Compose project
